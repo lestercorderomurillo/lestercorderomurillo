@@ -10,7 +10,7 @@
 
 **Web & mobile:** I build apps with React Native, Expo, and Next.js, sharing business logic across iOS, Android, and the web.
 
-**Real-time graphics & spatial audio:** I build Vulkan path tracers for global illumination and 3D audio systems that let players locate an impact by ear.
+**Real-time graphics & spatial audio:** I build Vulkan path tracers for global illumination and 3D audio systems.
 
 **AI security:** I build prompt injection filters and test which requests get blocked, which pass, and why.
 

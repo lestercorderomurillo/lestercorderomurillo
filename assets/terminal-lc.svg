@@ -424,7 +424,7 @@
 <text x="1614" y="477.62" fill="#ff3129" stroke="#ff3129" stroke-width=".6" style="white-space:pre">+</text>
 </g>
 <!-- Icons from Simple Icons 15.20.0, https://github.com/simple-icons/simple-icons -->
-<g transform="translate(38 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>OpenAI</title>
+<g transform="translate(38 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#10A37F" stroke="#10A37F" stroke-width=".47" xml:space="preserve"><title>OpenAI</title>
 <text x="0" y="5" style="white-space:pre">           .xO%@#%@x+</text>
 <text x="0" y="11" style="white-space:pre">         .x@#%OxxO#%@O. ..</text>
 <text x="0" y="17" style="white-space:pre">        +%@O+      +#%@#%@#%x.</text>
@@ -450,31 +450,31 @@
 <text x="0" y="137" style="white-space:pre">          .. .O#%@OxxO%@#x.</text>
 <text x="0" y="143" style="white-space:pre">               +x#%@#%Ox.</text>
 </g></g>
-<g transform="translate(321 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Hugging Face</title>
-<text x="0" y="11" style="white-space:pre">            .+xOOOOOOxx.</text>
-<text x="0" y="17" style="white-space:pre">         .x#%@#%@#%@#%@#%x.</text>
-<text x="0" y="23" style="white-space:pre">       .O@#%@#%@#%@#%@#%@#%O.</text>
-<text x="0" y="29" style="white-space:pre">      x%@#%@#%@#%@#%@#%@#%@#%x</text>
-<text x="0" y="35" style="white-space:pre">     O%@#%@#%@#%@#%@#%@#%@#%@#O</text>
-<text x="0" y="41" style="white-space:pre">    x%@#%@#OxO%@#%@#%@OxO#%@#%@O</text>
-<text x="0" y="47" style="white-space:pre">   +%@#%@#x   x#%@#%@x   +@#%@#%x</text>
-<text x="0" y="53" style="white-space:pre">   %@#x.+%+ ..+%@#%@#x.+ .#+.x%@#.</text>
-<text x="0" y="59" style="white-space:pre">  +@#%x .@#x@#%@#%@#%@#%x#%+ +@#%+</text>
-<text x="0" y="65" style="white-space:pre">  x#%@#%@#%@#%@#%@#%@#%@#%@#%@#%@x</text>
-<text x="0" y="71" style="white-space:pre">  x%@#%@#%@#xx#%@#%@#%xx%@#%@#%@#O</text>
-<text x="0" y="77" style="white-space:pre">  x@#%@#%@#%+  .+xxx+. .@#%@#%@#%x</text>
-<text x="0" y="83" style="white-space:pre">  +#O@#%@#%@O   .  .   x#%@#%@#O@+</text>
-<text x="0" y="89" style="white-space:pre">  .+x+x@Oxx#%x.x@OO@O.x#%xxO@x+x+.</text>
-<text x="0" y="95" style="white-space:pre">    #%+++O+x@#%@#%@#%@#%x+O+++@#</text>
-<text x="0" y="101" style="white-space:pre">+%x. O#+.#%.O%@#%@#%@#%O.%@.+@O .x%+</text>
-<text x="0" y="107" style="white-space:pre"> +O%O.+@+ O#.O#%@#%@#%O.%O +@+.O#O+</text>
-<text x="0" y="113" style="white-space:pre">xx++x%xx%xO%@+x@#%@#%x+%@Ox@xx@x++xx</text>
-<text x="0" y="119" style="white-space:pre">+O@Ox+#%@#%@#%+x%@#%x+%@#%@#%@+xO#O+</text>
-<text x="0" y="125" style="white-space:pre">xOx+x#%@#%@#%@O+@#%@+O@#%@#%@#%x+xOx</text>
-<text x="0" y="131" style="white-space:pre">.xOOO%@#%@#%@#.x#OO#x.#%@#%@#%@OOOx.</text>
-<text x="0" y="137" style="white-space:pre">   .+xxOOOOOx.        .xOOOOOxx+.</text>
+<g transform="translate(321 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FFD21E" stroke="#FFD21E" stroke-width=".47" xml:space="preserve"><title>Hugging Face</title>
+<text x="0" y="11" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">            .+xOOOOOOxx.</text>
+<text x="0" y="17" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">         .x#%@#%@#%@#%@#%x.</text>
+<text x="0" y="23" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">       .O@#%@#%@#%@#%@#%@#%O.</text>
+<text x="0" y="29" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">      x%@#%@#%@#%@#%@#%@#%@#%x</text>
+<text x="0" y="35" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">     O%@#%@#%@#%@#%@#%@#%@#%@#O</text>
+<text x="0" y="41" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">    x%@#%@#OxO%@#%@#%@OxO#%@#%@O</text>
+<text x="0" y="47" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">   +%@#%@#x   x#%@#%@x   +@#%@#%x</text>
+<text x="0" y="53" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">   %@#   %+ ..+%@#%@#x.+ .#   %@#.</text><text x="0" y="53" fill="#FF6559" stroke="#FF6559" style="white-space:pre">      x.+                  +.x</text>
+<text x="0" y="59" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">  +@#%   @#x@#%@#%@#%@#%x#%   @#%+</text><text x="0" y="59" fill="#FF6559" stroke="#FF6559" style="white-space:pre">      x .                  + +</text>
+<text x="0" y="65" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">  x#%@#%@#%@#%@#%@#%@#%@#%@#%@#%@x</text>
+<text x="0" y="71" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">  x%@#%@#%@#xx#%@#%@#%xx%@#%@#%@#O</text>
+<text x="0" y="77" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">  x@#%@#%@#%+  .+xxx+. .@#%@#%@#%x</text>
+<text x="0" y="83" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">  +#O@#%@#%@O          x#%@#%@#O@+</text><text x="0" y="83" fill="#FF6967" stroke="#FF6967" style="white-space:pre">                .  .</text>
+<text x="0" y="89" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">  .+x+x@Ox                xO@x+x+.</text><text x="0" y="89" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">          x#%x.x@OO@O.x#%x</text>
+<text x="0" y="95" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">    #%+++O+              +O+++@#</text><text x="0" y="95" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">           x@#%@#%@#%@#%x</text>
+<text x="0" y="101" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">+%x. O#+.#%.            .%@.+@O .x%+</text><text x="0" y="101" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">            O%@#%@#%@#%O</text>
+<text x="0" y="107" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre"> +O%O.+@+ O#.          .%O +@+.O#O+</text><text x="0" y="107" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">             O#%@#%@#%O</text>
+<text x="0" y="113" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">xx++x%xx%xO%@+        +%@Ox@xx@x++xx</text><text x="0" y="113" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">              x@#%@#%x</text>
+<text x="0" y="119" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">+O@Ox+#%@#%@#%+      +%@#%@#%@+xO#O+</text><text x="0" y="119" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">               x%@#%x</text>
+<text x="0" y="125" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">xOx+x#%@#%@#%@O      O@#%@#%@#%x+xOx</text><text x="0" y="125" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">               +@#%@+</text>
+<text x="0" y="131" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">.xOOO%@#%@#%@#.      .#%@#%@#%@OOOx.</text><text x="0" y="131" fill="#FFD21E" stroke="#FFD21E" style="white-space:pre">               x#OO#x</text>
+<text x="0" y="137" fill="#FFAA32" stroke="#FFAA32" style="white-space:pre">   .+xxOOOOOx.        .xOOOOOxx+.</text>
 </g></g>
-<g transform="translate(604 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>LangChain</title>
+<g transform="translate(604 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#86D7C6" stroke="#86D7C6" stroke-width=".47" xml:space="preserve"><title>LangChain</title>
 <text x="0" y="35" style="white-space:pre">        ....................</text>
 <text x="0" y="41" style="white-space:pre">    .xO#%@#%@#%@#%@#%@#%@#%@#Ox.</text>
 <text x="0" y="47" style="white-space:pre">  .O%@#%@#%@#%@#%@#%@#%@#%@#%@#%O.</text>
@@ -490,7 +490,7 @@
 <text x="0" y="107" style="white-space:pre">    .xO@#%@#%@#%@#%@#%@#%@#%@Ox.</text>
 <text x="0" y="113" style="white-space:pre">        ....................</text>
 </g></g>
-<g transform="translate(38 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>React</title>
+<g transform="translate(38 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#61DAFB" stroke="#61DAFB" stroke-width=".47" xml:space="preserve"><title>React</title>
 <text x="0" y="11" style="white-space:pre">        .xOxx.        .xOOx.</text>
 <text x="0" y="17" style="white-space:pre">       .#OxxO@#+    x%@OxxO%.</text>
 <text x="0" y="23" style="white-space:pre">       O%    .x@#++#%x.    @O</text>
@@ -514,7 +514,7 @@
 <text x="0" y="131" style="white-space:pre">       .%OxxO#%x    +@#OxxO@.</text>
 <text x="0" y="137" style="white-space:pre">        .xOOx.        .xxOx.</text>
 </g></g>
-<g transform="translate(321 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Next.js</title>
+<g transform="translate(321 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FFFFFF" stroke="#FFFFFF" stroke-width=".47" xml:space="preserve"><title>Next.js</title>
 <text x="0" y="5" style="white-space:pre">           .xxO@#%@#%Oxx.</text>
 <text x="0" y="11" style="white-space:pre">        .xO@#%@#%@#%@#%@#Ox.</text>
 <text x="0" y="17" style="white-space:pre">      .O#%@#%@#%@#%@#%@#%@#%O.</text>
@@ -540,7 +540,7 @@
 <text x="0" y="137" style="white-space:pre">        .xO@#%@#%@#%@#%@#Ox.</text>
 <text x="0" y="143" style="white-space:pre">           .xxO%@#%@#Oxx.</text>
 </g></g>
-<g transform="translate(604 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Angular</title>
+<g transform="translate(604 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FF2255" stroke="#FF2255" stroke-width=".47" xml:space="preserve"><title>Angular</title>
 <text x="0" y="5" style="white-space:pre">           .xx        xx.</text>
 <text x="0" y="11" style="white-space:pre">       .+xO@#          @#%x+.</text>
 <text x="0" y="17" style="white-space:pre">    .+O@#%@#.          .%@#%@O+.</text>
@@ -566,7 +566,7 @@
 <text x="0" y="137" style="white-space:pre">             +x#%@#%@x+</text>
 <text x="0" y="143" style="white-space:pre">               .x#%x.</text>
 </g></g>
-<g transform="translate(38 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Expo</title>
+<g transform="translate(38 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FFFFFF" stroke="#FFFFFF" stroke-width=".47" xml:space="preserve"><title>Expo</title>
 <text x="0" y="11" style="white-space:pre">              .xOOOOx.</text>
 <text x="0" y="17" style="white-space:pre">             .#%@#%@#%.</text>
 <text x="0" y="23" style="white-space:pre">            .#%@#%@#%@#.</text>
@@ -590,7 +590,7 @@
 <text x="0" y="131" style="white-space:pre">+#%@#x                        x#%@#+</text>
 <text x="0" y="137" style="white-space:pre"> .xO+                          +Ox.</text>
 </g></g>
-<g transform="translate(321 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Tailwind CSS</title>
+<g transform="translate(321 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#06B6D4" stroke="#06B6D4" stroke-width=".47" xml:space="preserve"><title>Tailwind CSS</title>
 <text x="0" y="29" style="white-space:pre">               ......</text>
 <text x="0" y="35" style="white-space:pre">            .xO%@#%@#Ox.</text>
 <text x="0" y="41" style="white-space:pre">           x@#%@#%@#%@#%O.</text>
@@ -608,7 +608,7 @@
 <text x="0" y="113" style="white-space:pre">            .xO@#%@#%Ox.</text>
 <text x="0" y="119" style="white-space:pre">               ......</text>
 </g></g>
-<g transform="translate(604 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Ionic</title>
+<g transform="translate(604 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#3880FF" stroke="#3880FF" stroke-width=".47" xml:space="preserve"><title>Ionic</title>
 <text x="0" y="5" style="white-space:pre">           .xxO@#%@#%Oxx.</text>
 <text x="0" y="11" style="white-space:pre">        .xO@#%@#%@#%@#%@#O.</text>
 <text x="0" y="17" style="white-space:pre">      .O#%@#Oxx+....+xx#%. xO#%O.</text>
@@ -634,7 +634,7 @@
 <text x="0" y="137" style="white-space:pre">        .xO@#%@#%@#%@#%@#Ox.</text>
 <text x="0" y="143" style="white-space:pre">           .xxO%@#%@#Oxx.</text>
 </g></g>
-<g transform="translate(2276 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>CrewAI</title>
+<g transform="translate(2276 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FF5A50" stroke="#FF5A50" stroke-width=".47" xml:space="preserve"><title>CrewAI</title>
 <text x="0" y="5" style="white-space:pre">               .xxxxxxxxx+</text>
 <text x="0" y="11" style="white-space:pre">             +xOx.     .+xO.</text>
 <text x="0" y="17" style="white-space:pre">           .OO+           .Ox</text>
@@ -660,7 +660,7 @@
 <text x="0" y="137" style="white-space:pre">      +Ox+.        .+xxx+</text>
 <text x="0" y="143" style="white-space:pre">        +xxxxxxxxxxxx+</text>
 </g></g>
-<g transform="translate(2559 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Claude</title>
+<g transform="translate(2559 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#D97757" stroke="#D97757" stroke-width=".47" xml:space="preserve"><title>Claude</title>
 <text x="0" y="5" style="white-space:pre">        .O#%.       xx</text>
 <text x="0" y="11" style="white-space:pre">        x#%@O      x@#x</text>
 <text x="0" y="17" style="white-space:pre">        .%@#%x     O#%+     .+</text>
@@ -686,7 +686,7 @@
 <text x="0" y="137" style="white-space:pre">        ..     .%@O       .</text>
 <text x="0" y="143" style="white-space:pre">                O#+</text>
 </g></g>
-<g transform="translate(2842 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Ollama</title>
+<g transform="translate(2842 69)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FFFFFF" stroke="#FFFFFF" stroke-width=".47" xml:space="preserve"><title>Ollama</title>
 <text x="0" y="5" style="white-space:pre">        .O#%+          +@#O.</text>
 <text x="0" y="11" style="white-space:pre">        @#x@#.        .@#x@#</text>
 <text x="0" y="17" style="white-space:pre">       +#x +%O        O#+ x%+</text>
@@ -712,7 +712,7 @@
 <text x="0" y="137" style="white-space:pre">    .@#                      @#.</text>
 <text x="0" y="143" style="white-space:pre">    .#%.                    .#%.</text>
 </g></g>
-<g transform="translate(2276 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>NestJS</title>
+<g transform="translate(2276 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#E0234E" stroke="#E0234E" stroke-width=".47" xml:space="preserve"><title>NestJS</title>
 <text x="0" y="5" style="white-space:pre">                    .OO x.</text>
 <text x="0" y="11" style="white-space:pre">                     xOx#%x</text>
 <text x="0" y="17" style="white-space:pre">            ......  .xO#%@#O</text>
@@ -738,7 +738,7 @@
 <text x="0" y="137" style="white-space:pre">                   .x#%x. .+</text>
 <text x="0" y="143" style="white-space:pre">                 .xOx+</text>
 </g></g>
-<g transform="translate(2559 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>.NET</title>
+<g transform="translate(2559 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#8862FF" stroke="#8862FF" stroke-width=".47" xml:space="preserve"><title>.NET</title>
 <text x="0" y="47" style="white-space:pre">    .xx.     .x+  .xxxxxx..xxxxxxxxx</text>
 <text x="0" y="53" style="white-space:pre">    +#%@.    +#O  x@#OOO%++%OO%@#OOO</text>
 <text x="0" y="59" style="white-space:pre">    +%O#%.   +%x  x#x         O#+</text>
@@ -750,7 +750,7 @@
 <text x="0" y="95" style="white-space:pre">@#x +%O     x#%O  x#%@#%@x    O#+</text>
 <text x="0" y="101" style="white-space:pre">+x. .++      ++.  .+++++++    ++.</text>
 </g></g>
-<g transform="translate(2842 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Spring Boot</title>
+<g transform="translate(2842 288)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#6DB33F" stroke="#6DB33F" stroke-width=".47" xml:space="preserve"><title>Spring Boot</title>
 <text x="0" y="11" style="white-space:pre">        .xOOOOOOOOOOOOOOOOx.</text>
 <text x="0" y="17" style="white-space:pre">       +#%@#%@#%@#%@#%@#%@#%+</text>
 <text x="0" y="23" style="white-space:pre">      +#%@#%@#%@#%@#%@#%@#%@#+</text>
@@ -774,7 +774,7 @@
 <text x="0" y="131" style="white-space:pre">       +%@#%@#%@#%@#%@#%@#%@+</text>
 <text x="0" y="137" style="white-space:pre">        .xOOOOOOOOOOOOOOOOx.</text>
 </g></g>
-<g transform="translate(2276 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>FastAPI</title>
+<g transform="translate(2276 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#00B5A4" stroke="#00B5A4" stroke-width=".47" xml:space="preserve"><title>FastAPI</title>
 <text x="0" y="5" style="white-space:pre">           .+xO@#%@#%Ox+.</text>
 <text x="0" y="11" style="white-space:pre">        .xO@#%@#%@#%@#%@#Ox.</text>
 <text x="0" y="17" style="white-space:pre">      .O#%@#%@#%@#%@#%@#%@#%O.</text>
@@ -800,7 +800,7 @@
 <text x="0" y="137" style="white-space:pre">        .xO@#%@#%@#%@#%@#Ox.</text>
 <text x="0" y="143" style="white-space:pre">           .+xO%@#%@#Ox+.</text>
 </g></g>
-<g transform="translate(2559 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Django</title>
+<g transform="translate(2559 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#44B78B" stroke="#44B78B" stroke-width=".47" xml:space="preserve"><title>Django</title>
 <text x="0" y="5" style="white-space:pre">                +%@#%@x   O@#%@#</text>
 <text x="0" y="11" style="white-space:pre">                +@#%@#x   @#%@#%</text>
 <text x="0" y="17" style="white-space:pre">                +#%@#%x   #%@#%@</text>
@@ -826,7 +826,7 @@
 <text x="0" y="137" style="white-space:pre">                    .x%@#%@#O.</text>
 <text x="0" y="143" style="white-space:pre">                       +x@O+</text>
 </g></g>
-<g transform="translate(2842 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#ffffff" stroke="#ffffff" stroke-width=".47" xml:space="preserve"><title>Laravel</title>
+<g transform="translate(2842 507)"><g font-family="monospace" font-weight="bold" font-size="6.65" fill="#FF2D20" stroke="#FF2D20" stroke-width=".47" xml:space="preserve"><title>Laravel</title>
 <text x="0" y="5" style="white-space:pre">     +xOOx.</text>
 <text x="0" y="11" style="white-space:pre">  .xOO+ .xOO+</text>
 <text x="0" y="17" style="white-space:pre">.xOx.      .xOx            +x.</text>

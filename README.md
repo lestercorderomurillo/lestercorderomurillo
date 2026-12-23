@@ -12,7 +12,7 @@
 
 **Real-time graphics & spatial audio:** I build Vulkan path tracers for global illumination and 3D audio systems.
 
-**AI security:** I build prompt injection filters and test which requests get blocked, which pass, and why.
+**AI security:** I build prompt injection and security filters and test which requests get blocked, which pass, and why.
 
 <p align="center">
   <a href="https://github.com/lestercorderomurillo"><img src="./assets/github-ascii.svg" width="126" alt="GitHub"></a>
